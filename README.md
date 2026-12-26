@@ -15,16 +15,18 @@
 
 <p align="center"><i>"Build what solves a problem, then make it better every day."</i></p>
 
+<p align="center"><a href="https://mulwamwau.vercel.app"><b>View my portfolio: mulwamwau.vercel.app</b></a></p>
+
 ## About me
 
-I'm Mwau, a full-stack engineer who takes products **from design to working software**: interface, API, database and deployment.
+I'm Mwau, a **full-stack engineer** who ship products **from design to real working software**: interface, API, database and deployment.
 
 I build for real problems in **maternal health, education, agriculture and commerce**.
 
 - **Building:** [MatCare](https://matcare-neon.vercel.app/), a maternal care platform
 - **Learning:** security engineering and full-stack engineering
-- **Open to:** freelance, contract and part-time roles in fintech and software companies
-- **Ask me about:** React, TypeScript, Django REST and M-Pesa Daraja
+- **Open to:** freelance, contract and part-time roles in ed-ech,agri-tech, health tech,fintech and software companies
+- **Ask me about:** React, Javascript, TypeScript, Django REST and M-Pesa Daraja
 
 ## Services I Offer
 
@@ -38,7 +40,7 @@ I build for real problems in **maternal health, education, agriculture and comme
 | **Portfolio websites** | Professionals and creatives |
 | **Web hosting** | Keeping your website online |
 | **Domains** | Your website address |
-| **Google Maps integration** | Showing customers where to find you |
+| **Maps integration** | Showing customers where to find you |
 
 [Request a quote](mailto:timmulwa123@gmail.com?subject=Website%20services%20enquiry)
 
@@ -59,11 +61,11 @@ I build for real problems in **maternal health, education, agriculture and comme
 
 <img src="https://skillicons.dev/icons?i=ts,js,react,tailwind,vite,html,css,bootstrap&theme=dark" alt="TypeScript, JavaScript, React, Tailwind CSS, Vite, HTML, CSS, Bootstrap" />
 
-**Backend and data**
+**Backend**
 
 <img src="https://skillicons.dev/icons?i=python,django,nodejs,express,firebase,mysql,mongodb&theme=dark" alt="Python, Django, Node.js, Express, Firebase, MySQL, MongoDB" />
 
-**Cloud, tooling and design**
+**Cloud and design**
 
 <img src="https://skillicons.dev/icons?i=vercel,netlify,gcp,git,githubactions,linux,bash,powershell,figma&theme=dark&perline=9" alt="Vercel, Netlify, Google Cloud, Git, GitHub Actions, Linux, Bash, PowerShell, Figma" />
 
@@ -72,7 +74,7 @@ I build for real problems in **maternal health, education, agriculture and comme
 <img src="https://skillicons.dev/icons?i=github,vscode&theme=dark" alt="GitHub, Visual Studio Code" />
 <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor" />
 
-**Also:** M-Pesa Daraja (sandbox) · Gemini API · Playwright · Testing Library · React Native · PyTorch
+**Also:** M-Pesa Daraja (sandbox) · API · Playwright · Testing Library · React Native · PyTorch
 
 ## How I work
 
@@ -100,9 +102,9 @@ I build for real problems in **maternal health, education, agriculture and comme
 >
 > "Every bug fixed is a lesson earned."
 
-## Partner with me on MatCare
+## Partner with me on **MatCare**
 
-I'm looking for **health-tech organisations, hospitals and clinicians** to help strengthen MatCare:
+I'm looking for **health-tech organisations, hospitals and clinicians** to help strengthen **MatCare**:
 
 - Clinical guidance on maternal care workflows
 - Pilot facilities willing to give structured feedback
@@ -111,4 +113,4 @@ If this is your field, [email me](mailto:matcareafrica@gmail.com?subject=MatCare
 
 ---
 
-<p align="center"><b>Hiring, or have a product to build?</b> <a href="mailto:timmulwa123@gmail.com">Let's talk.</a><br/>If something here is useful, follow along.</p>
+<p align="center"><b>Hiring, or have a product to build?</b> <a href="mailto:timmulwa123@gmail.com">Let's talk.</a><br/>If something here is useful, follow along and star the repo</p>
