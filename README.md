@@ -10,18 +10,31 @@
 
 ## About me
 
-I'm Mwau, a full stack engineer who takes products **from design to working software**: interface, API, database and deployment.
+I'm Mwau, a full-stack engineer who takes products **from design to working software**: interface, API, database and deployment.
 
-Also a technical healthcare founder for **MatCare**
+I build for real problems in **maternal health, education, agriculture and commerce**.
 
-I build for real problems in **maternal health, education, agriculture ,enterprises and commerce**.
+- **Building:** [MatCare](https://matcare-neon.vercel.app/), a maternal care platform
+- **Learning:** security engineering and full-stack engineering
+- **Open to:** freelance, contract and part-time roles in fintech and software companies
+- **Ask me about:** React, TypeScript, Django REST and M-Pesa Daraja
 
--  **Building:** [MatCare](https://matcare-neon.vercel.app/), a maternal care software platform
--  **Learning:** security engineering and full-stack engineering
-- **Open to:** freelance, contract and part-time roles in fintech,health tech,ed tech,Non profits and software companies
--  **Ask me about:** React,Javascript, TypeScript, Django REST and M-Pesa Daraja
+## Services
 
-##  Featured work
+| Service | Made for |
+|---|---|
+| **Restaurant websites** | Restaurants and food businesses |
+| **Corporate websites** | Companies and organisations |
+| **Luxury hotel websites** | High-end hotels and hospitality brands |
+| **Tours and travel websites** | Tour operators and travel agencies |
+| **E-commerce websites** | Businesses selling online |
+| **Portfolio websites** | Professionals and creatives |
+| **Web hosting** | Keeping your website online |
+| **Domains** | Your website address |
+
+[Request a quote](mailto:timmulwa123@gmail.com?subject=Website%20services%20enquiry)
+
+## Featured work
 
 | Project | What it does | Built with | Links |
 |---|---|---|---|
@@ -38,7 +51,7 @@ I build for real problems in **maternal health, education, agriculture ,enterpri
 
 <img src="https://skillicons.dev/icons?i=ts,js,react,tailwind,vite,html,css,bootstrap&theme=dark" alt="TypeScript, JavaScript, React, Tailwind CSS, Vite, HTML, CSS, Bootstrap" />
 
-**Backend**
+**Backend and data**
 
 <img src="https://skillicons.dev/icons?i=python,django,nodejs,express,firebase,mysql,mongodb&theme=dark" alt="Python, Django, Node.js, Express, Firebase, MySQL, MongoDB" />
 
@@ -46,7 +59,7 @@ I build for real problems in **maternal health, education, agriculture ,enterpri
 
 <img src="https://skillicons.dev/icons?i=vercel,netlify,gcp,git,githubactions,linux,bash,powershell,figma&theme=dark&perline=9" alt="Vercel, Netlify, Google Cloud, Git, GitHub Actions, Linux, Bash, PowerShell, Figma" />
 
-**Also:** M-Pesa Daraja (sandbox) ·  API · Playwright · Testing Library · React Native · PyTorch
+**Also:** M-Pesa Daraja (sandbox) · Gemini API · Playwright · Testing Library · React Native · PyTorch
 
 ## How I work
 
@@ -54,7 +67,7 @@ I build for real problems in **maternal health, education, agriculture ,enterpri
 - **Design for failure.** Validate inputs, show clear errors and keep secrets out of the repository.
 - **Ship, then improve.** Get a working version live and iterate on feedback.
 
-##  GitHub activity
+## GitHub activity
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=t-mwau&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
@@ -63,15 +76,15 @@ I build for real problems in **maternal health, education, agriculture ,enterpri
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=t-mwau&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution graph" width="100%" />
 </p>
 
-##  Partner with me on MatCare
+## Partner with me on MatCare
 
-I'm looking for **health-tech partners,health organisations, hospitals and clinicians** to help strengthen **MatCare**:
+I'm looking for **health-tech organisations, hospitals and clinicians** to help strengthen MatCare:
 
 - Clinical guidance on maternal care workflows
 - Pilot facilities willing to give structured feedback
 
-For partnerships reach out, [email me](mailto:matcareafrica@gmail.com?subject=MatCare%20partnership) with a short note on what you have in mind.
+If this is your field, [email me](mailto:timmulwa123@gmail.com?subject=MatCare%20partnership) with a short note on what you have in mind.
 
 ---
 
-<p align="center"><b>Hiring, or have a product to build?</b> <a href="mailto:timmulwa123@gmail.com">Let's talk.</a><br/>If something here is useful, follow along.</p>
+<p align="center"><b>Hiring, or have a product to build?</b> <a href="mailto:timmulwa123@gmail.com">Let's talk.</a><br/>If something here is useful, follow along and star the repo</p>
