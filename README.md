@@ -1,16 +1,12 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0d9488,100:22c55e&height=200&section=header&text=Timothy%20Mwau&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Engineer%20%C2%B7%20Product%20Builder&descSize=18&descAlignY=60" alt="Timothy Mwau, Full-Stack Engineer and Product Builder" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0d9488,100:22c55e&height=200&section=header&text=Timothy%20Mwau&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Engineer%20%C2%B7%20Product%20Builder&descSize=18&descAlignY=60" alt="Timothy Mwau, Full Stack Engineer and Product Builder" width="100%" />
 
 <p align="center">
-  <a href="https://mulwamwau.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0D9488?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+ 
   <a href="https://www.linkedin.com/in/timothymwau/"><img src="https://img.shields.io/badge/LinkedIn-timothymwau-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="mailto:timmulwa123@gmail.com"><img src="https://img.shields.io/badge/Email-Hire_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://x.com/TimMwau"><img src="https://img.shields.io/badge/X-@TimMwau-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://youtube.com/@codingprojectske"><img src="https://img.shields.io/badge/YouTube-codingprojectske-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
   <a href="https://tiktok.com/@codingprojectske"><img src="https://img.shields.io/badge/TikTok-codingprojectske-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
-</p>
-
-<p align="center">
-  <img src="./assets/avatar.svg" alt="Timothy Mwau" width="300" />
 </p>
 
 <p align="center"><i>"Build what solves a problem, then make it better every day."</i></p>
